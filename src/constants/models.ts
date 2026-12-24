@@ -8,23 +8,28 @@ export interface ModelOption {
 }
 
 export const AVAILABLE_MODELS: ModelOption[] = [
-  { id: 'gpt-4o', label: 'GPT-4o', provider: 'openai', providerLabel: 'OpenAI' },
   {
-    id: 'claude-3-5-sonnet-latest',
-    label: 'Claude 3.5 Sonnet',
-    provider: 'anthropic',
-    providerLabel: 'Anthropic',
-  },
-  {
-    id: 'gemini-2.5-flash',
-    label: 'Gemini 2.5 Flash',
+    id: 'gemini-3.5-flash-lite',
+    label: 'Gemini 3.5 Flash Lite',
     provider: 'google',
     providerLabel: 'Google',
   },
-  { id: 'gpt-4o-mini', label: 'GPT-4o Mini', provider: 'openai', providerLabel: 'OpenAI' },
   {
-    id: 'claude-sonnet-4-0',
-    label: 'Claude Sonnet 4',
+    id: 'gemini-3.5-flash',
+    label: 'Gemini 3.5 Flash',
+    provider: 'google',
+    providerLabel: 'Google',
+  },
+  { id: 'gpt-4o', label: 'GPT-4o', provider: 'openai', providerLabel: 'OpenAI' },
+  {
+    id: 'gpt-5.4-mini',
+    label: 'GPT-5.4 Mini',
+    provider: 'openai',
+    providerLabel: 'OpenAI',
+  },
+  {
+    id: 'claude-sonnet-4-6',
+    label: 'Claude Sonnet 4.6',
     provider: 'anthropic',
     providerLabel: 'Anthropic',
   },
@@ -39,6 +44,12 @@ export interface ProviderConfig {
 
 export const PROVIDERS: ProviderConfig[] = [
   {
+    id: 'google',
+    name: 'Google (Gemini)',
+    placeholder: 'AIza... atau AQ....',
+    hint: 'Didapat dari aistudio.google.com/apikey (tersedia kuota gratis)',
+  },
+  {
     id: 'openai',
     name: 'OpenAI (ChatGPT)',
     placeholder: 'sk-...',
@@ -49,11 +60,5 @@ export const PROVIDERS: ProviderConfig[] = [
     name: 'Anthropic (Claude)',
     placeholder: 'sk-ant-...',
     hint: 'Didapat dari console.anthropic.com/settings/keys',
-  },
-  {
-    id: 'google',
-    name: 'Google (Gemini)',
-    placeholder: 'AIza...',
-    hint: 'Didapat dari aistudio.google.com/apikey',
   },
 ];

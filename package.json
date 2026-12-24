@@ -3,10 +3,20 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.128",
+    "@ai-sdk/google": "^4.0.149",
+    "@ai-sdk/openai": "^4.0.144",
+    "ai": "^7.1.20",
     "expo": "~58.1.5",
+    "expo-clipboard": "~58.0.4",
+    "expo-secure-store": "~58.0.4",
+    "expo-sqlite": "~58.0.20",
     "expo-status-bar": "~58.0.6",
+    "punycode": "^2.3.1",
     "react": "19.3.0",
-    "react-native": "0.88.2"
+    "react-native": "0.88.2",
+    "react-native-markdown-display": "^7.0.2",
+    "react-native-safe-area-context": "~5.11.1"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
